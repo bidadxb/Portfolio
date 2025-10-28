@@ -36,8 +36,8 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-20 md:py-32 bg-background">
-      <div className="container mx-auto px-6">
+    <section id="skills" className="min-h-screen py-20 md:py-32 bg-background flex items-center snap-start snap-always">
+      <div className="container mx-auto px-6 w-full">
         <div className="max-w-7xl mx-auto">
           
           {/* Section Header */}
